@@ -6,4 +6,4 @@ All the modules in this project is developed in a modular way so that it is very
 
 Here is the list of modules / functionalities which are currently available with the application.
 
-1. User module
+1. [USER MODULE](https://github.com/Focalworks/cybertron/wiki/User-module)
